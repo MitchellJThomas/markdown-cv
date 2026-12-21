@@ -11,17 +11,17 @@ Software Team Leader, Architect, Builder & Security Engineer
 </div>
 
 ## Skills
-- Languages: Python, Go (Golang), Java, Clojure, SQL
-- Cloud & Orchestration: AWS, Azure, Kubernetes, Docker, Helm, Terraform, on-premises Kubernetes
-- Data & Streaming: Kafka, Spark, Postgres, Apache Geode (GemFire), distributed key-value stores
-- Observability: OpenTelemetry, Thanos, Prometheus-style monitoring, 99.9% uptime SLOs
-- Architecture: microservices, asynchronous messaging, event-driven systems, cloud-native design,
-               lift-and-shift and re-platforming to AWS, internal developer platforms (Backstage),
-               GraphQL (Ariadne), RAG and vector databases
 - Security Engineering: vulnerability scanners, automated security-control assessment,
                security-by-design in Kubernetes/cloud-native environments, threat modeling
                (including LLM-assisted team threat modeling), secure microservice patterns,
                blue-team / agentic security automation
+- Languages: Python, Go (Golang), Java, Clojure, SQL
+- Cloud & Orchestration: AWS, Azure, Kubernetes, Docker, Helm, Terraform
+- Data & Streaming: Kafka, Spark, Postgres, Apache Geode (GemFire), distributed key-value stores
+- Observability: Datadog, OpenTelemetry, Thanos, Prometheus-style monitoring
+- Architecture: microservices, asynchronous messaging, event-driven systems, cloud-native design,
+               lift-and-shift and re-platforming to AWS, internal developer platforms (Backstage),
+               GraphQL (Ariadne), RAG and vector databases
 - Engineering Leadership: technical direction for 25-engineer org, architect mentorship,
                on-call rotation ownership, cross-functional delivery, near-shore team building,
                open-source standards work (Open Cybersecurity Alliance TSC)
@@ -59,13 +59,12 @@ __Cloudera, Inc.__, Portland, OR (remote)
 __Fortra (formerly Tripwire Inc.)__, Portland, OR
 
  - Senior Software Architect, Principal Developer
-   - Managed strategic architect research team focusing on advanced security control assessment technologies and organizational methodology.
-   - Lead a lift-and-shift product effort to offer Tripwire Enterprise on AWS cloud services.
-   - Introduced Backstage improving team component ownership and decreasing time-to-resolution during on-call duties.
-   - Blog author. see https://www.tripwire.com/profile/mitch-thomas
+   - Managed strategic architect research team of 3 focusing on advanced security control assessment technologies and organizational methodology.
+   - Lead migration of Tripwire Enterprise from on-prem monolith to 8 AWS streaming cloud services from new agent architecture, implmenting agent streaming fairness across 100s of hosts (patent 10,313,257)
+   - Introduced Backstage for ownership of 8 microservices and 4 APIs decreasing time-to-resolution during on-call duties.
 
  - Senior Developer, Software Architect
-   - Principal developer for Tripwire Log Center, architecting the core engine for automated security state assessment across IT infrastructures.
+   - Principal developer for Tripwire Log Center, architecting the core engine with 100s of rules running accross 40 or more hosts automating security state assessment across IT infrastructures conssisting of 1000s of hosts.   
    - Principal developer for many Tripwire products utilizing AWS, Kubernetes, security-focused micro-service patterns and asynchronous messaging
    - Bootstrapped near-shore team of 20 engineers in Mexico.
    
@@ -73,12 +72,12 @@ __Fortra (formerly Tripwire Inc.)__, Portland, OR
 __GemTalk Systems (formerly GemStone Inc.)__, Beaverton, OR
 
  - Architect, Staff Engineer
-   - Engineer on <a href="https://geode.apache.org/">Apache Geode</a>, a high perforance distributed k/v store 
+   - Engineer on <a href="https://geode.apache.org/">Apache Geode</a>, a high performance distributed k/v store 
 
 __DoubleClick Inc. (formerly NetGravity Inc.)__, San Mateo, CA
 
  - Senior Engineer, QA Staff Engineer
-   - Engineer on Java ad-serving system operating at internet scale
+   - Engineer on Java ad-serving system operating at internet scale (acquired by Google, 2007)
 
 ## Education
 
