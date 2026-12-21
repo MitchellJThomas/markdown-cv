@@ -3,7 +3,7 @@ layout: cv
 title: Mitchell Thomas' Resume
 ---
 # Mitchell Thomas
-Software Architect & Security Engineering Leader
+Software Team Leader, Architect, Builder & Security Engineer
 
 <div id="webaddress">
 <a href="mailto:resume.tiptop451@passmail.net">resume.tiptop451@passmail.net</a>
@@ -15,11 +15,18 @@ Software Architect & Security Engineering Leader
  - Foster a "human-in-the-loop" engineering culture, ensuring software architects maintain oversight of automated security tooling.
  - Promote security-by-design principles in cloud-native architectures and Kubernetes environments.
  - Leverage interactive LLM frameworks to enhance threat modeling and security workflows.
- - Languages: Python, Golang, Java, Clojure, C#, Unison
- - Frameworks/Platforms: Cursor, Claude Code, Helm, Terraform, AWS, Kubernetes, OpenTelemetry, Kafka, Spark 4
+ - Languages: Python, Golang, Java, Clojure
+ - Frameworks/Platforms: Claude Code, Helm, Terraform, AWS, Kubernetes, OpenTelemetry, Kafka, Spark 4, Postgres, GraphQL (Ariadne)
 
 ## Occupation
-`Oct 2022 - Present`
+`Jun 2026 - Present`
+__Horizon 3 AI, Inc.__, Portland, OR (remote)
+ - Staff Software Data Engineer
+   - Lead and expanded our software controls team delivering a greenfield software solution in 6 months.
+   - Extensive use of AI tooling for rapid research, development and deployment of software.
+   - Starting work on agentic software security defense (aka blue team agents)
+
+`Oct 2022 - Jun 2026`
 __Cloudera, Inc.__, Portland, OR (remote)
 
  - Principal Engineer, IC7
@@ -44,12 +51,13 @@ __Fortra (formerly Tripwire Inc.)__, Portland, OR
    - Managed strategic architect research team focusing on advanced security control assessment technologies and organizational methodology.
    - Lead a lift-and-shift product effort to offer Tripwire Enterprise on AWS cloud services.
    - Introduced Backstage improving team component ownership and decreasing time-to-resolution during on-call duties.
+   - https://www.tripwire.com/profile/mitch-thomas
 
  - Senior Developer, Software Architect
    - Principal developer for Tripwire Log Center, architecting the core engine for automated security state assessment across IT infrastructures.
    - Principal developer for many Tripwire products utilizing AWS, Kubernetes, security-focused micro-service patterns and asynchronous messaging
    - Bootstrapped near-shore team of 20 engineers in Mexico.
-
+   
 `2004 - 2009`
 __GemTalk Systems (formerly GemStone Inc.)__, Beaverton, OR
 
@@ -75,4 +83,4 @@ __<a href="https://patents.google.com/patent/US9992230B1/en?oq=9%2c992%2c230">US
 
 <!-- ### Footer
 
-Last updated: Apr 2026 -->
+Last updated: Dec 2026 -->
