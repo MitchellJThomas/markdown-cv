@@ -11,12 +11,22 @@ Software Team Leader, Architect, Builder & Security Engineer
 </div>
 
 ## Skills
- - Design and architect automated security solutions, including vulnerability scanners and security control assessment systems.
- - Foster a "human-in-the-loop" engineering culture, ensuring software architects maintain oversight of automated security tooling.
- - Promote security-by-design principles in cloud-native architectures and Kubernetes environments.
- - Leverage interactive LLM frameworks to enhance threat modeling and security workflows.
- - Languages: Python, Golang, Java, Clojure
- - Frameworks/Platforms: Claude Code, Helm, Terraform, AWS, Kubernetes, OpenTelemetry, Kafka, Spark 4, Postgres, GraphQL (Ariadne)
+= Languages: Python, Go (Golang), Java, Clojure, SQL
+- Cloud & Orchestration: AWS, Azure, Kubernetes, Docker, Helm, Terraform, on-premises Kubernetes
+- Data & Streaming: Kafka, Spark, Postgres, Apache Geode (GemFire), distributed key-value stores
+- Observability: OpenTelemetry, Thanos, Prometheus-style monitoring, 99.9% uptime SLOs
+- Architecture: microservices, asynchronous messaging, event-driven systems, cloud-native design,
+               lift-and-shift and re-platforming to AWS, internal developer platforms (Backstage),
+               GraphQL (Ariadne), RAG and vector databases
+- Security Engineering: vulnerability scanners, automated security-control assessment,
+               security-by-design in Kubernetes/cloud-native environments, threat modeling
+               (including LLM-assisted team threat modeling), secure microservice patterns,
+               blue-team / agentic security automation
+- Engineering Leadership: technical direction for 25-engineer org, architect mentorship,
+               on-call rotation ownership, cross-functional delivery, near-shore team building,
+               open-source standards work (Open Cybersecurity Alliance TSC)
+- AI/LLM Tooling: LLM frameworks for security workflows, retrieval-augmented generation (RAG),
+               coding-assistant enablement
 
 ## Patents
 
