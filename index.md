@@ -11,7 +11,7 @@ Software Team Leader, Architect, Builder & Security Engineer
 </div>
 
 ## Skills
-= Languages: Python, Go (Golang), Java, Clojure, SQL
+- Languages: Python, Go (Golang), Java, Clojure, SQL
 - Cloud & Orchestration: AWS, Azure, Kubernetes, Docker, Helm, Terraform, on-premises Kubernetes
 - Data & Streaming: Kafka, Spark, Postgres, Apache Geode (GemFire), distributed key-value stores
 - Observability: OpenTelemetry, Thanos, Prometheus-style monitoring, 99.9% uptime SLOs
