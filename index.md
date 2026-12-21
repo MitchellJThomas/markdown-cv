@@ -7,7 +7,7 @@ Software Team Leader, Architect, Builder & Security Engineer
 
 <div id="webaddress">
 <a href="mailto:resume.tiptop451@passmail.net">resume.tiptop451@passmail.net</a>
-| <a href="http://github.com/MitchellJThomas">Github</a> | <a href="https://www.linkedin.com/in/mitch-thomas-7b7644/">LinkedIn</a> | <a href="https://www.youtube.com/watch?v=G2c5VY_IIU4">2013 Oregon TAO Ignite presentation</a>
+| <a href="http://github.com/MitchellJThomas">GitHub</a> | <a href="https://www.linkedin.com/in/mitch-thomas-7b7644/">LinkedIn</a>
 </div>
 
 ## Skills
@@ -18,7 +18,14 @@ Software Team Leader, Architect, Builder & Security Engineer
  - Languages: Python, Golang, Java, Clojure
  - Frameworks/Platforms: Claude Code, Helm, Terraform, AWS, Kubernetes, OpenTelemetry, Kafka, Spark 4, Postgres, GraphQL (Ariadne)
 
-## Occupation
+## Patents
+
+__<a href="https://patents.google.com/patent/US10313257B1/en?oq=10%2c313%2c257">US Patent 10,313,257</a> Agent message delivery fairness__
+
+__<a href="https://patents.google.com/patent/US9992230B1/en?oq=9%2c992%2c230">US Patent 9,992,230</a> Assessing security control quality and state in an information technology infrastructure__.
+
+
+## Professional Experience
 `Jun 2026 - Present`
 __Horizon 3 AI, Inc.__, Portland, OR (remote)
  - Staff Software Data Engineer
@@ -44,42 +51,35 @@ __Open Cybersecurity Alliance__
 
  - Member of Technical Steering Committee and Architecture Working Group
 
-`2009 - Oct 2022`
+`Jun 2009 - Oct 2022`
 __Fortra (formerly Tripwire Inc.)__, Portland, OR
 
  - Senior Software Architect, Principal Developer
    - Managed strategic architect research team focusing on advanced security control assessment technologies and organizational methodology.
    - Lead a lift-and-shift product effort to offer Tripwire Enterprise on AWS cloud services.
    - Introduced Backstage improving team component ownership and decreasing time-to-resolution during on-call duties.
-   - https://www.tripwire.com/profile/mitch-thomas
+   - Blog author. see https://www.tripwire.com/profile/mitch-thomas
 
  - Senior Developer, Software Architect
    - Principal developer for Tripwire Log Center, architecting the core engine for automated security state assessment across IT infrastructures.
    - Principal developer for many Tripwire products utilizing AWS, Kubernetes, security-focused micro-service patterns and asynchronous messaging
    - Bootstrapped near-shore team of 20 engineers in Mexico.
    
-`2004 - 2009`
+`Earlier`
 __GemTalk Systems (formerly GemStone Inc.)__, Beaverton, OR
 
  - Architect, Staff Engineer
-   - Engineer on GemFire now <a href="https://geode.apache.org/">Apache Geode</a>, a distributed k/v store.
+   - Engineer on <a href="https://geode.apache.org/">Apache Geode</a>, a high perforance distributed k/v store 
 
-`1996 - 2004`
 __DoubleClick Inc. (formerly NetGravity Inc.)__, San Mateo, CA
 
- - Engineer
-   - Engineer on DoubleClick Ad technology acquired by Google in 2007 and still in use today.
+ - Senior Engineer, QA Staff Engineer
+   - Engineer on Java ad-serving system operating at internet scale
 
 ## Education
 
-`1987-1991`
 __BSEE Santa Clara University, Santa Clara, CA__
 
-## Patents
-
-__<a href="https://patents.google.com/patent/US10313257B1/en?oq=10%2c313%2c257">US Patent 10,313,257</a> Agent message delivery fairness__
-
-__<a href="https://patents.google.com/patent/US9992230B1/en?oq=9%2c992%2c230">US Patent 9,992,230</a> Assessing security control quality and state in an information technology infrastructure__.
 
 <!-- ### Footer
 
