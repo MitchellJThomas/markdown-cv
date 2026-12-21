@@ -38,10 +38,9 @@ __<a href="https://patents.google.com/patent/US9992230B1/en?oq=9%2c992%2c230">US
 ## Professional Experience
 `Jun 2026 - Present`
 __Horizon 3 AI, Inc.__, Portland, OR (remote)
- - Staff Software Data Engineer
-   - Lead and expanded our software controls team delivering a greenfield software solution in 6 months.
-   - Extensive use of AI tooling for rapid research, development and deployment of software.
-   - Starting work on agentic software security defense (aka blue team agents)
+ - Staff Software Data Engineer  (intentional IC move from Principal to build hands-on at an AI focused product-stage company)
+   - Hands on tech lead, shipping GQL and data models for UI and LLM consumption for delivery to customers
+   - Built EDR research lab and collaborated designing future agentic blue team features.
 
 `Oct 2022 - Jun 2026`
 __Cloudera, Inc.__, Portland, OR (remote)
@@ -55,11 +54,6 @@ __Cloudera, Inc.__, Portland, OR (remote)
    - Mentor to engineers focusing on career ladder, improving team and cross-team communications, and increasing productivity through coding assistant tooling.
    - Led cross-functional teams in maintaining 99.9% uptime for cloud-native data services through robust monitoring and proactive infrastructure optimization.
    - Led on-call engineering support rotations, facilitated engineering/support liason meetings prioritizing important engineering escalations and improving process.
-
-`Dec 2019 - Jan 2022`
-__Open Cybersecurity Alliance__
-
- - Member of Technical Steering Committee and Architecture Working Group
 
 `Jun 2009 - Oct 2022`
 __Fortra (formerly Tripwire Inc.)__, Portland, OR
