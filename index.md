@@ -3,12 +3,10 @@ layout: cv
 title: Mitchell Thomas' Resume
 ---
 # Mitchell Thomas
-Software Team Leader, Architect, Builder & Security Engineer
+Staff Software Engineer | Principal Engineer — Legacy Modernization, Cloud Platforms, Application Security
+<div id="webaddress">Portland, OR | Remote (US) | <a href="mailto:resume.tiptop451@passmail.net">email</a> | <a href="http://github.com/MitchellJThomas">GitHub</a> | <a href="https://www.linkedin.com/in/mitch-thomas-7b7644/">LinkedIn</a></div>
 
-<div id="webaddress">
-<a href="mailto:resume.tiptop451@passmail.net">resume.tiptop451@passmail.net</a>
-| <a href="http://github.com/MitchellJThomas">GitHub</a> | <a href="https://www.linkedin.com/in/mitch-thomas-7b7644/">LinkedIn</a>
-</div>
+Principal engineer with 25+ years building and modernizing large-scale systems. Led a 25-engineer org delivering cloud-native data and observability platforms on AWS, Azure and Kubernetes; spent my Fortra years building automated security-assessment tooling that finds and prioritizes vulnerabilities across large IT estates (2 patents). Looking to apply that to moving a large legacy application portfolio onto a modern, lower-vulnerability platform.
 
 ## Skills
 - Security Engineering: vulnerability scanners, automated security-control assessment,
