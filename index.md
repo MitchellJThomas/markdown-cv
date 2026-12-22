@@ -45,7 +45,7 @@ __Horizon 3 AI, Inc.__, Portland, OR (remote)
 __Cloudera, Inc.__, Portland, OR (remote)
 
  - Principal Engineer, IC7
-   - Responsible for the technology direction of Observability and Data Engineering products.
+   - Research and selected technology direction of Observability and Data Engineering products.
    - Led 25 engineers delivering secure, cloud-native data engineering product releases on AWS, Azure, and On-Premises (Kubernetes).
    - Developed an interactive LLM framework to enhance team-based threat modeling exercises, accelerating the identification of attack vectors while keeping architects central to validation.
    - Conducted technology research and evaluation of vector database options to build Retrieval Augmented Generation (RAG) solutions.
@@ -59,7 +59,7 @@ __Fortra (formerly Tripwire Inc.)__, Portland, OR
 
  - Senior Software Architect, Principal Developer
    - Managed strategic architect research team of 3 focusing on advanced security control assessment technologies and organizational methodology.
-   - Led migration of Tripwire Enterprise from on-prem monolith to 8 AWS streaming cloud services from new agent architecture, implementing agent streaming fairness across 100s of hosts (patent 10,313,257)
+   - Led migration of Tripwire Enterprise from on-prem monolith to 8 AWS streaming cloud services from new agent architecture, implementing agent streaming fairness across 100s of hosts (patents <a href="https://patents.google.com/patent/US9992230B1/en?oq=9%2c992%2c230">9,992,230</a> and <a href="https://patents.google.com/patent/US10313257B1/en?oq=10%2c313%2c257">10,313,257</a>)
    - Introduced Backstage for ownership of 8 microservices and 4 APIs decreasing time-to-resolution during on-call duties.
 
  - Senior Developer, Software Architect
