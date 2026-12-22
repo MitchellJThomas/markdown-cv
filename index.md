@@ -52,18 +52,18 @@ __Cloudera, Inc.__, Portland, OR (remote)
    - Delivered real time Cloudera Observability features introducing OpenTelemetry and Thanos, capturing over 5 million in revenue.
    - Mentor to engineers focusing on career ladder, improving team and cross-team communications, and increasing productivity through coding assistant tooling.
    - Led cross-functional teams in maintaining 99.9% uptime for cloud-native data services through robust monitoring and proactive infrastructure optimization.
-   - Led on-call engineering support rotations, facilitated engineering/support liason meetings prioritizing important engineering escalations and improving process.
+   - Led on-call engineering support rotations, facilitated engineering/support liaison meetings prioritizing important engineering escalations and improving process.
 
 `Jun 2009 - Oct 2022`
 __Fortra (formerly Tripwire Inc.)__, Portland, OR
 
  - Senior Software Architect, Principal Developer
    - Managed strategic architect research team of 3 focusing on advanced security control assessment technologies and organizational methodology.
-   - Lead migration of Tripwire Enterprise from on-prem monolith to 8 AWS streaming cloud services from new agent architecture, implmenting agent streaming fairness across 100s of hosts (patent 10,313,257)
+   - Lead migration of Tripwire Enterprise from on-prem monolith to 8 AWS streaming cloud services from new agent architecture, implementing agent streaming fairness across 100s of hosts (patent 10,313,257)
    - Introduced Backstage for ownership of 8 microservices and 4 APIs decreasing time-to-resolution during on-call duties.
 
  - Senior Developer, Software Architect
-   - Principal developer for Tripwire Log Center, architecting the core engine with 100s of rules running accross 40 or more hosts automating security state assessment across IT infrastructures conssisting of 1000s of hosts.   
+   - Principal developer for Tripwire Log Center, architecting the core engine with 100s of rules running across 40 or more hosts automating security state assessment across IT infrastructures consisting of 1000s of hosts.   
    - Principal developer for many Tripwire products utilizing AWS, Kubernetes, security-focused micro-service patterns and asynchronous messaging
    - Bootstrapped near-shore team of 20 engineers in Mexico.
    
