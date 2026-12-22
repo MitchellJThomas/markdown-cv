@@ -38,9 +38,10 @@ __<a href="https://patents.google.com/patent/US9992230B1/en?oq=9%2c992%2c230">US
 ## Professional Experience
 `Jun 2026 - Present`
 __Horizon 3 AI, Inc.__, Portland, OR (remote)
- - Staff Software Data Engineer  (intentional IC move from Principal to build hands-on at an AI focused product-stage company)
-   - Hands on tech lead, shipping GQL and data models for UI and LLM consumption for delivery to customers
-   - Built EDR research lab and collaborated designing future agentic blue team features.
+ - Staff Software Data Engineer (chose Staff over Principal role returning to hands-on delivery at a product-stage company)
+   - Shipped 90+ code reviews shaping dozens of GraphQL APIs and data queries for alpha release of product in 7 months.
+   - Hands on tech lead, structuring 100+ Jira items over 14 Sprints for a team of 6; tracked over 14 Product Management requirements across 8 Figma design iterations for on-time delivery.
+   - Built agentic blue team research lab around five endpoint protection products testing many agentic tools and approaches
 
 `Oct 2022 - Jun 2026`
 __Cloudera, Inc.__, Portland, OR (remote)
