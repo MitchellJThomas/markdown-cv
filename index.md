@@ -46,7 +46,7 @@ __Cloudera, Inc.__, Portland, OR (remote)
 
  - Principal Engineer, IC7
    - Responsible for the technology direction of Observability and Data Engineering products.
-   - Lead 25 engineers delivering secure, cloud-native data engineering product releases on AWS, Azure, and On-Premises (Kubernetes).
+   - Led 25 engineers delivering secure, cloud-native data engineering product releases on AWS, Azure, and On-Premises (Kubernetes).
    - Developed an interactive LLM framework to enhance team-based threat modeling exercises, accelerating the identification of attack vectors while keeping architects central to validation.
    - Conducted technology research and evaluation of vector database options to build Retrieval Augmented Generation (RAG) solutions.
    - Delivered real time Cloudera Observability features introducing OpenTelemetry and Thanos, capturing over 5 million in revenue.
@@ -59,7 +59,7 @@ __Fortra (formerly Tripwire Inc.)__, Portland, OR
 
  - Senior Software Architect, Principal Developer
    - Managed strategic architect research team of 3 focusing on advanced security control assessment technologies and organizational methodology.
-   - Lead migration of Tripwire Enterprise from on-prem monolith to 8 AWS streaming cloud services from new agent architecture, implementing agent streaming fairness across 100s of hosts (patent 10,313,257)
+   - Led migration of Tripwire Enterprise from on-prem monolith to 8 AWS streaming cloud services from new agent architecture, implementing agent streaming fairness across 100s of hosts (patent 10,313,257)
    - Introduced Backstage for ownership of 8 microservices and 4 APIs decreasing time-to-resolution during on-call duties.
 
  - Senior Developer, Software Architect
